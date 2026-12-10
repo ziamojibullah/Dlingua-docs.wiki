@@ -88,6 +88,7 @@ Because DLingua's core client operations run through internal `createServerFn` R
 2. **`POST /api/v1/coach/messages`** — Submits a learner coaching prompt (`message`, optional `mode` such as `Mission | Ask | Method`, and `persona` such as `Sara | Daniel`) and returns a `200 OK` JSON response containing the streamed/structured coach reply, vocabulary notes, and remaining daily message allowance[cite: 11, 13].
 
 > **[Insert Swagger Screenshot here]** — Capture a screenshot of your Swagger API editor/project showing both documented endpoints (`GET /api/v1/themes/today` and `POST /api/v1/coach/messages`) and drag-and-drop it here.
+<img width="1440" height="900" alt="Screenshot 2026-12-10 at 21 37 13" src="https://github.com/user-attachments/assets/c13e109a-dcab-4858-b957-386d3bfe5a5d" />
 
 ## Related Topics
 * [[DLingua-System-Architecture]]
