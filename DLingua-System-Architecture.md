@@ -7,8 +7,8 @@
 ## How the Architecture Works
 On initial page load, pages render on the server and then run interactively in the browser. Back-end operations are implemented as typed server functions that the browser calls directly; the framework serializes each call into an HTTP request executed inside a stateless edge worker runtime. Because the runtime keeps no state in memory between requests, all persistent data resides in the cloud database or object storage.
 
-<img width="644" height="367" alt="Screenshot 2026-12-10 at 21 41 07" src="https://github.com/user-attachments/assets/6c6f33f6-74be-4427-b72b-2c26a1a233d5" />
-<img width="664" height="367" alt="Screenshot 2026-12-10 at 21 43 51" src="https://github.com/user-attachments/assets/105515f5-1002-49a9-93b6-3a55ac513bdd" />
+<img width="720" height="367" alt="Screenshot 2026-12-10 at 21 41 07" src="https://github.com/user-attachments/assets/6c6f33f6-74be-4427-b72b-2c26a1a233d5" />
+<img width="720" height="367" alt="Screenshot 2026-12-10 at 21 43 51" src="https://github.com/user-attachments/assets/105515f5-1002-49a9-93b6-3a55ac513bdd" />
 
 
 ### Client Delivery Forms
